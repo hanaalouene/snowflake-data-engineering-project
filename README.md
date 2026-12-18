@@ -1,5 +1,10 @@
-Welcome to your new dbt project!
+# End-to-End Data Engineering Project with Snowflake & dbt
 
+An end-to-end Data Engineering project built using **Snowflake, dbt, and Apache Airflow** to design and implement a modern data transformation pipeline.
+
+The project focuses on data ingestion, transformation, and modeling, following best practices to build a structured and scalable data warehouse. It leverages dbt to transform raw data into clean, reliable, and analytics-ready datasets using SQL, while Snowflake serves as the cloud data warehouse.
+
+The project also incorporates workflow orchestration with Apache Airflow to automate and manage pipeline execution.
 ### Using the starter project
 
 Try running the following commands:
